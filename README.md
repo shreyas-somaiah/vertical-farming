@@ -216,3 +216,4 @@ The crop catalogue (`backend/app/data/crops.json`) carries a provenance note and
 - **Photo analysis FAILED:** the upload is kept anyway; use *Re-run analysis* on the obstacles page.
 - **3D view blank:** WebGL is disabled in your browser. The 2D plan shows the same geometry.
 - **Schema errors after pulling changes:** run `alembic upgrade head`.
+"# vertical-farming" 
